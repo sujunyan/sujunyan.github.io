@@ -489,7 +489,7 @@ FUNCTION {format.addr.pub}
 FUNCTION {format.paddress}
 { address empty$
     { "" }
-    { "(" address * ")" * }
+    { address }
   if$
 }
 
@@ -716,10 +716,10 @@ FUNCTION {inproceedings}
       format.bvolume output
       format.number.series output
       format.paddress output
-      format.pages output
       organization output
       publisher output
       format.date "year" output.check
+      format.pages output
     }
     { format.incoll.inproc.crossref output.nonnull
       format.pages output
