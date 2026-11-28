@@ -394,7 +394,7 @@ FUNCTION {format.pages}
 { pages empty$
     { "" }
     { pages multi.page.check
-        { "pp.~" pages n.dashify * }
+        { "pp.~\mbox{" pages n.dashify * "}" * }
         { "p.~" pages * }
       if$
     }
